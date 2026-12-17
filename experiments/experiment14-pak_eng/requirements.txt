@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+statsmodels
+scikit-learn
+torch
+transformers>=4.46,<5
+datasets
+accelerate
+sentencepiece
+protobuf

@@ -1,0 +1,160 @@
+﻿TEKS_RUMUSAN,LABEL_JENIS_RUMUSAN,PRED_LR,CORRECT_LR,PRED_SVM,CORRECT_SVM,PRED_BILSTM,CORRECT_BILSTM,PRED_INDOBERT,CORRECT_INDOBERT,PRED_XLMR,CORRECT_XLMR,TOTAL_CORRECT,TOTAL_WRONG
+"Mahasiswa Mampu memahami konsep dasar, arsitektur dan pengetahuan lain terkait Cloud Computing serta menerapkan layanan cloud computing platform",4,2,0,2,0,2,0,3,0,2,0,0,5
+Total derivatives.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu menerapkan manipulasi data XML.,3,3,1,3,1,2,0,3,1,3,1,4,1
+Sentiment Analysis.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Komponen infrastruktur kualitas perangkat lunak.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu memahami istilah-istilah bahasa inggris dalam dunia kreatif.,4,4,1,4,1,4,1,3,0,3,0,3,2
+Exception handling dalam pemrograman java.,3,3,1,2,0,3,1,3,1,3,1,4,1
+Mampu mengidentifikasi masalah komputasi dan menerapkan algoritma dengan bahasa Csharp pada objektif berjenis pencarian dan eliminasi,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Access control, firewall, VPN, serta Intrusion Detection Prevention System (IDPS).",3,3,1,3,1,3,1,3,1,3,1,5,0
+CASE tools dan efeknya pada perangkat lunak.,3,3,1,2,0,3,1,3,1,3,1,4,1
+Mahasiswa Mampu menerapkan pengetahuan tentang prinsip kota cerdas untuk menyusun sebuah rencana induk dan peta jalan kota cerdas pada studi kasus.,2,3,0,3,0,3,0,2,1,3,0,1,4
+Dokumentasi Pengujian Perangkat Lunak.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mampu memahami, menjabarkan, dan mengimplementasikan kegiatan evaluasi dan audit TI di organisasi.",2,2,1,2,1,3,0,2,1,2,1,4,1
+Mahasiswa Mampu menerapkan pengujian otomatis dan dokumentasi yang memadai sehingga perangkat lunak mudah dikembangkan lanjut.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu merancang aplikasi berbasis mobile dan web yang terintegrasi dengan basis data yang diperlukan untuk mengembangkan sistem layanan virtual terpadu sesuai kebutuhan organisasi.,1,4,0,4,0,2,0,2,0,2,0,0,5
+Mahasiswa Mampu menyusun analisis hasil evaluasi model yang runtut dan dapat direproduksi.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu menyusun proposal pengajuan ide dan rancangan dari produk proyek visual animasi 3D yang akan dibuat,3,3,1,3,1,3,1,3,1,3,1,5,0
+Pengantar Teori Bahasa dan Automata.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Use case diagram, Use case Specification dan Activity Diagram.",3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu menerapkan perencanaan tugas pribadi pada proyek pengembangan perangkat lunak semester.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Menunjukkan sikap taat hukum, disiplin dan berkontribusi dalam peningkatan kehidupan bermasyarakat dan bernegara berdasarkan pancasila.",1,4,0,1,1,4,0,2,0,2,0,1,4
+Realitas maya pada perangkat bergerak.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Menghargai keanekaragaman budaya, pandangan, agama, dan kepercayaan, serta pendapat atau temuan orisinal orang lain.",4,3,0,3,0,3,0,3,0,3,0,0,5
+Mahasiswa Mampu menerapkan perencanaan proyek dan pembagian peran tim (backlog dan sprint) dengan metode kerja tangkas.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Log dan Syslog.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Menunjukan sikap taat hukum berbahasa dalam bermasyarakat dan bernegara berdasarkan pancasila,2,1,0,1,0,3,0,4,0,3,0,0,5
+Aplikasi untuk Jaringan.,3,2,0,2,0,3,1,3,1,3,1,3,2
+Mahasiswa Mampu menerapkan computational thinking dan logika informatika dalam beberapa contoh kasus keilmuan komputer.,2,2,1,2,1,3,0,3,0,2,1,3,2
+"Mahasiswa Mampu mengembangkan aplikasi pemrosesan bahasa alami (klasifikasi teks, analisis sentimen, atau tanya-jawab) berorientasi kecerdasan artifisial untuk persoalan spesifik, dengan evaluasi kinerja yang jelas.",2,2,1,2,1,2,1,2,1,2,1,5,0
+"Mampu memahami beberapa teknik animasi dan efek dalam sebuah studi kasus proyek, meliputi (Teknik Masking dan Transition, Efek Visual 2D seperti Partikel, Efek Cahaya dan Bayangan, Teknik Animasi Mask untuk menggabungkan berbagai elemen visual dan menciptakan hasil akhir animasi yang kohesif).",4,4,1,4,1,4,1,3,0,3,0,3,2
+"Mahasiswa Mampu mengevaluasi implikasi etis, sosial, dan keberlanjutan penggunaan kecerdasan artifisial generatif (bias, hak cipta, privasi, dan konsumsi sumber daya) berdasarkan nilai-nilai Islam berkemajuan dan Pancasila, disertai rekomendasi penggunaan yang bertanggung jawab.",2,3,0,3,0,2,1,2,1,2,1,3,2
+Mahasiswa Mampu mengembangkan agen pencarian dan antarmukanya sehingga perilaku sistem sesuai kebutuhan.,3,3,1,3,1,3,1,3,1,2,0,4,1
+Memiliki keMampu anuntuk mengintegrasikan konsep- konsep ilmiah dan teknologi terbaru ke dalam strategi bisnis dan pengembangan perangkat lunak untuk mencapai hasil yang inovatif dan kompetitif.,3,3,1,3,1,3,1,2,0,2,0,3,2
+Mahasiswa Mampu menyusun tinjauan pustaka dan metode penelitian sesuai format institusi.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Menyusun laporan analisis data menggunakan software statistik.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Platform komputasi geoinformasi.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu melakukan proses evaluasi diri dan bertanggung jawab atas pencapaian hasil pekerjaan sendiri serta pekerjaan di bawah tanggung jawabnya.,4,4,1,4,1,1,0,2,0,3,0,2,3
+Mampu menerapkan dan mengolah aset-aset berbasis 3 dimensi,2,2,1,2,1,2,1,3,0,2,1,4,1
+Stack.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Menghitung probabilitas menggunakan distribusi binomial.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mampu menerapkan teknik pengurutan (sorting) dan pencarian (searching) data pada array dalam bahasa pemrograman C (CPMK 1, CPMK 2).",3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mampu menggunakan pendekatan pemodelan kecerdasan buatan dalam mengoptimalkan proses produksi dan integrasi efek visual pada Teknologi Visual Effect, Visual Effect & Compositing, dan Visual Effect CGI sesuai kebutuhan digital kreatif.",2,3,0,3,0,3,0,2,1,3,0,1,4
+Mahasiswa Mampu menganalisis penggunaan pola desain dan penanganan kesalahan untuk menentukan teknik pemrograman yang sesuai kebutuhan.,3,3,1,2,0,3,1,3,1,3,1,4,1
+"Mahasiswa Mampu menerapkan proyeksi dan koordinat homogen untuk menampilkan objek tiga dimensi pada bidang layar, dengan hasil visual yang benar.",3,2,0,2,0,2,0,3,1,3,1,2,3
+Mahasiswa Mampu merancang arsitektur terdistribusi yang skalabel dan toleran terhadap kegagalan.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mampu mengimplementasikan prinsip-prinsip pengambilan gambar berupa angle, composition dan shot size",3,3,1,4,0,3,1,3,1,3,1,4,1
+"Mahasiswa Mampu menerapkan konsep matematika grafika (koordinat, vektor, matriks transformasi geometri 2D/3D, dan proyeksi) untuk memanipulasi dan menampilkan objek grafis, dengan hasil perhitungan dan visual yang benar.",2,3,0,2,1,2,1,2,1,3,0,3,2
+Mampu mengintegrasikan ilmu pengetahuan pada proses bisnis dan rekayasa perangkat lunak,2,3,0,3,0,3,0,2,1,2,1,2,3
+"Mahasiswa Mampu menerapkan aturan tata bahasa dan kosakata bahasa Inggris umum melalui 3 HOTS (communication dan critical thinking, collaboration) dari 6C HOTS [Students will be able to implement fundamental English grammar and vocabulary through 3 HOTS aspects of communication, critical thinking and collaboration]",2,2,1,2,1,2,1,2,1,3,0,4,1
+Virtual reality modeling language (VRML).,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mampu mengimplementasikan tahapan dalam proses pengambilan video dengan memahami prinsip-prinsip dalam videografi berupa Angle, Composition, Shot Size, dan Camera Movement",3,3,1,4,0,3,1,3,1,3,1,4,1
+"Mampu memahami dan mengimplementasikan proses produksi lebih lanjut yang meliputi (uv, texturing, rigging dan animasi)",4,4,1,4,1,4,1,3,0,3,0,3,2
+"Mampu mengimplementasikan berbagai elemen animasi 3D berupa modelling (environment dan character), uv mapping dan texturing, rigging dan penganimasian",3,3,1,3,1,3,1,3,1,3,1,5,0
+"Menginternalisasi nilai, norma, dan etika akademik.",1,3,0,4,0,3,0,3,0,3,0,0,5
+"Mahasiswa Mampu menjelaskan konsep transmisi data (sinyal, media transmisi, modulasi, multiplexing, serta deteksi dan koreksi kesalahan) yang mendasari layanan komunikasi data pada sistem berbagai platform, secara tepat.",2,3,0,3,0,2,1,2,1,2,1,3,2
+"Mahasiswa Mampu mengaplikasikan ilmu pengetahuan dan teknologi secara sistematisuntuk menciptakan Visual Effect yang inovatif, berdaya guna, dan sesuai dengan standar industri kreatif digital.",2,3,0,3,0,3,0,3,0,3,0,0,5
+Mahasiswa Mampu mendemokan keMampu an dalam mengoperasikan solusi data mining untuk menghasilkan kesimpulan dan evaluasi pada aktivitas organisasi mendatang.,3,3,1,3,1,3,1,3,1,2,0,4,1
+Mampu mencari referensi-referensi permainan digital dan menjelaskan kembali alur cerita dan objektif-objektif yang digunakan pada permainan digital,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu memahami aspek teknis forensik dijital.,2,2,1,2,1,4,0,3,0,3,0,2,3
+"Mahasiswa Mampu menentukan solusi sistem persamaan linier secara tepatmenggunakan operasi baris elementer, serta menerapkan invers matriks dalam penyelesaiannya.",3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mahasiswa Mampu menerapkan strategi belajar mandiri sepanjang hayat (penelusuran literatur terkini, refleksi, dan penerimaan masukan) selama penyelesaian skripsi, dibuktikan dengan catatan bimbingan dan revisi yang terdokumentasi.",2,3,0,3,0,3,0,2,1,3,0,1,4
+"Mampu menerapkan serta memecahkan kasus sederhana dari metode Sorting dan Searching baik secara mandiri maupun kerjasama sebagai pengetahuan dasar dan konsep dengan kinerja mandiri, bermutu, dan terukur.",2,2,1,2,1,2,1,2,1,2,1,5,0
+Logika Informatika.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu mengimplementasikan semua tahapan alur produksi animasi 2D ke dalam sebuah produksi digital berupa cuplikan gerak karakter animasi 2 dimensi.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Menulis Publikasi Ilmiah Berkualitas.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Layanan Virtualisasi Berbasis Container.,3,2,0,2,0,3,1,3,1,3,1,3,2
+"Mahasiswa Mampu mengidentifikasi dan menjelaskan kembali fungsi peralatan dasar dalam produksi audio, seperti mikrifon, mixer, dan perangkat perekam",3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu menghasilkan sebuah situs web interaktif yang sederhana dengan memanfaatkan berbagai teknologi dan kakas terkini.,2,3,0,3,0,2,1,3,0,3,0,1,4
+"Mahasiswa Mampu menganalisis struktur data linear (larik, senarai berantai, tumpukan, dan antrean) beserta kompleksitas operasinya.",3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mampu memahami semua alur produksi animasi 3D, meliputi pra produksi (idea, story, storyboard, animatic dan design), produksi (layout, R&D, modelling, texturing, rigging, animation, vfx, lighting, dan rendering) dan paska produksi (compositing, color correction)",4,4,1,4,1,4,1,3,0,3,0,3,2
+Mampu memahami dan menimplementasikan hak asasi manusia dan nasionalisme dalam kehidupan bermasyarakat.,4,4,1,4,1,4,1,2,0,2,0,3,2
+"Mahasiswa Mampu mengidentifikasi kandidat obyek, atribut, dan perilakunya (metode) dari hasil analisis kebutuhan pengguna (seperti user stories dan personas)",3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu merekayasa penerapan berbagai macam tipe interaksi antara pengguna dengan komputer.,2,2,1,2,1,2,1,3,0,3,0,3,2
+Studi kasus perancangan berbasis SOA.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu mengimplemetasikan konsep-konsep dasar komputasi interaktif pada pengembangan perangkat lunak,2,2,1,2,1,3,0,2,1,2,1,4,1
+Analisis Kebutuhan Data Warehouse.,3,3,1,3,1,3,1,3,1,3,1,5,0
+SQL vs NoSQL dan tren masa akan datang.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu mendemonstrasikan komunikasi terbuka dan sikap saling mendukungdalam pengerjaan proyek bersama.,3,3,1,3,1,3,1,2,0,3,1,4,1
+Mahasiswa Mampu mendeskripsikan dasar-dasar pemrograman Java mengenai sintak dasar pada pemrograman Java.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mahasiswa Mampu merancang diagram DFD (Data Flow Diagram), class diagram (diawali dengan melakukan analisis terhadap item apa saja yang berpotensi menjadi kelas), activity diagram, sequence diagram, implementasikan konsep requirement validation dari studi kasus tertentu, pemahaman terhadap konsep software testing. Tidak hanya itu, mahasiswa juga diperlengkapi dengan keMampu an dalam menyediakan solusi dari hasil analisis dan pemodelan atas sistem perangkat lunak dalam bentuk Software Architectural Design dan mendokumentasikan perancangan perangkat lunak dalam dokumen pengembangan produk",4,3,0,3,0,3,0,2,0,3,0,0,5
+"Mampu menjelaskan manajemen proses, memori dan I/O dalam sistem operasi.",2,3,0,2,1,3,0,3,0,2,1,2,3
+Mahasiswa Mampu mendemonstrasikan integrasi hasil kerja tim menjadi produk akhir yang sesuai target mitra.,3,2,0,2,0,2,0,3,1,3,1,2,3
+Komputer Hardware dan file system.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mampu memelihara dan mengembangkan jaringan kerja dengan pembimbing, kolega, sejawat baik di dalam maupun di luar lembaganya.",4,4,1,4,1,4,1,2,0,2,0,3,2
+Penanganan masukan (input handling).,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu mengimplementasikan framework untuk membangun website.,2,3,0,3,0,3,0,3,0,3,0,0,5
+Memahami analisis dan desain sistem dengan REST.,2,2,1,2,1,3,0,3,0,3,0,2,3
+Mampu menganalisis ide bisnis yang memiliki potensi untuk dikembangkan,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu menggunakan metode faktorisasi matriks seperti LU Decomposition dan QR Decomposition dalam pemecahan masalah numerik dan analisis data.,2,3,0,3,0,3,0,3,0,3,0,0,5
+"Mampu menerapkan struktur data array multi dimensi dalam bahasa pemrograman C (CPMK 1, CPMK 2).",3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu mengimplementasikan prototype front end sesuai rancangan,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu menerapkan prinsip-prinsip rekayasa untuk menghasilkan perangkat lunak berbasis web.,2,2,1,2,1,3,0,3,0,2,1,3,2
+"Mahasiswa Mampu merancang rangkaian logika kombinasional (adder, multiplexer, dan dekoder) berdasarkan aljabar Boolean sesuai spesifikasi.",3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu menganalisis kebutuhan data dan keterkaitan antarentitas pada suatu persoalan sistem informasi untuk menghasilkan model data (diagram ER dan skema relasional ternormalisasi) yang benar.,2,3,0,3,0,2,1,3,0,2,1,2,3
+Layanan Database Non-Relasional di Cloud.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu memahami dan mengimplementasikan konsep dasar matematika diskrit logis dan kritis dalam menyelesaikan permasalahan matematika yang berkaitan,4,4,1,4,1,4,1,2,0,2,0,3,2
+Fungsi hash.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu memanfaatkan teknologi informasi untuk merancang efek animasi frame by frame dengan pendekatan teknis yang terstruktur dan kreativitas yang sesuai kebutuhan proyek.,3,3,1,3,1,2,0,3,1,3,1,4,1
+"Mampu mengimplementasikan (teknik, metode dan teknologi) yang efektif pada tahapan pra produksi, meliputi (naskah cerita, storyboard, dan concept art)",3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu membangun rangkaian sensor dan aktuator yang berfungsi pada prototipe IoT.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu menjelaskan dan menganalisis urgensi pengembangan perangkat lunak dalam sebuah organisasi.,3,3,1,3,1,3,1,2,0,2,0,3,2
+Mampu menggunakan teknik pemrogramman berorientasi objek meliputi polimorfisme menggunakan bahasa Csharp,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Kuantitatif, Kualitatif, dan Kombinasi.",4,3,0,3,0,3,0,3,0,3,0,0,5
+Konsep & Arsitektur DBMS.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mahasiswa Mampu mendemonstrasikan kolaborasi dalam tim, termasuk komunikasi efektif dengan pemangku kepentingan (end user/stakeholders) dan pemahaman terhadap dinamika kerja tim.",3,2,0,2,0,3,1,3,1,2,0,2,3
+Mampu menjelaskan mekanisme enkripsi secara umum.,2,3,0,2,1,3,0,3,0,3,0,1,4
+Mahasiswa Mampu merancang proses pengembangan interactive media dan sesuai kebutuhan proyek,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu menjelaskan prinsip kerja jaringan mobile.,2,2,1,2,1,2,1,3,0,3,0,3,2
+Tools pengembangan database NoSQL dan bahasa pemrograman.,3,3,1,2,0,3,1,3,1,3,1,4,1
+Mampu menerapkan prinsip-prinsip rekayasa untuk menghasilkan perangkat lunak pada platform gim.,2,2,1,2,1,3,0,3,0,2,1,3,2
+Melakukan uji hipotesis untuk rata-rata dan proporsi populasi.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Extract, Transform, and Load (ETL).",3,3,1,3,1,3,1,3,1,3,1,5,0
+Monitoring Layanan Cloud.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu menyusun demo produk dan menyajikannya pada forum yang sesuai.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu mengimplementasikan server web dan pemantauan kinerja jaringan untuk menjaga ketersediaan layanan.,3,3,1,2,0,3,1,3,1,2,0,3,2
+Instruction Set Architecture.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mampu mengambil keputusansecara tepatdalam konteks penyelesaian masalah di bidang keahliannya, berdasarkan hasil analisis informasi dan data.",1,2,0,1,1,3,0,2,0,2,0,1,4
+Dynamic SQL.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Pengenalan Teknologi Blockchain.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mampu memahami tata bahasa, dan pemilihan kata, dan makna kata pada bahasa jepang",4,4,1,4,1,4,1,2,0,3,0,3,2
+"Mahasiswa Mampu berkomunikasisecara efektifdalam tim, mendukung kolaborasi yang produktif, serta menyampaikan ide dan solusi terkait pengelolaan dan pengembangan visual effect dengan jelas dan persuasif.",3,3,1,3,1,3,1,2,0,2,0,3,2
+Manajemen personalia keamanan informasi.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mendemonstrasikan keMampu an dalam menyiapkan arsitektur server basis data melalui skenario penanganan permasalahan-permasalahan pokok suatu server menggunakan perangkat RDBMS yang populer.,2,2,1,2,1,3,0,3,0,2,1,3,2
+Pengenalan Pemrograman SQL Dasar.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mampu menerapkan nilai-nilai 3M (Mar-Tuhan, Mar-roha, Mar-bisuk) dalam kehidupan sehari-hari, khususnya dalam proses pembelajaran dan penerapan ilmu pengetahuan dan teknologi, sehingga dapat menyelesaikan persoalan nyata secara holistik.",1,4,0,4,0,2,0,2,0,2,0,0,5
+Mahasiswa Mampu menjelaskan persiapan data yang digunakan dalam data mining.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu mengkonfigurasi lingkungan pengembangan terintegrasi yang digunakan dalam pembuatan projek Android.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Komponen SQA dalam siklus proyek.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu mengembangkan program menggunakan bahasa pemrograman yang relevan seperti Python untuk mengimplementasikan solusi AI dan ML.,2,3,0,3,0,3,0,3,0,2,1,1,4
+Layanan Jaringan (Networking) di Cloud.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu menerapkan rancangan basis data dan mengimplementasikan Transact-SQL dan query tabel,2,3,0,3,0,3,0,3,0,3,0,0,5
+Mahasiswa Mampu mendeskripsikan dasar-dasar pemrograman Java mengenai Java Decision Making.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mampu memahami perkembangan teknologi, teknis, hingga metode terbaru dalam industri animasi 2D, khususnya pada tahapan penerapan teknik digital cut out dan efek visual 2D.",4,4,1,4,1,4,1,3,0,3,0,3,2
+"Mahasiswa Mampu menyusun luaran publikasi hasil proyek capstone (artikel, poster, dan demo produk) serta mempublikasikannya melalui forum dan media yang sesuai, dengan materi yang runtut dan menarik.",2,3,0,2,1,2,1,3,0,3,0,2,3
+Mampu memahami struktur dan atribut data vektor dan raster.,2,2,1,2,1,4,0,3,0,3,0,2,3
+Mampu mencontohkan teknik pemrograman berorientasi objek,2,2,1,2,1,2,1,3,0,3,0,3,2
+Mampu mengaplikasikan tata bahasa jepang sederhana dalam penyampaian makna sebuah kalimat.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mampu mengimplementasikan proses editing gambar kedalam produk kreatif digital,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Mahasiswa Mampu menerapkan pendekatan, metode dan teknik perancangan UX dengan tepat dan sistematis.",3,3,1,3,1,3,1,3,1,2,0,4,1
+"Mahasiswa Mampu menerapkan konsep logika proposisi, himpunan, relasi, fungsi, kombinatorika, dan teori graf untuk memodelkan dan menyelesaikan permasalahan komputasi, dengan penalaran yang benar.",2,3,0,3,0,2,1,2,1,2,1,3,2
+Konsep pemrograman terstruktur dan paradigma pemrograman.,3,2,0,2,0,3,1,3,1,3,1,3,2
+"Mahasiswa Mampu menghitung dan menginterpretasikan ukuran pemusatan dan penyebaran data, seperti mean, median, varians, dan standar deviasi.",2,3,0,3,0,3,0,3,0,3,0,0,5
+"Mahasiswa Mampu menggunakan teknik CGI dalam produksi visual effect untuk mendukung narasi yang bermakna, dengan memperhatikan aspek etika, budaya, dan nilai-nilai humaniora dalam pembuatan karya visual.",3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu mengevaluasi hasil pengujian usability lintas perangkat dan menyusun rekomendasi perbaikan yang berdasar data.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu menerapkan jadwal belajar dan pengerjaan latihan pemrograman dasar yang realistis.,3,2,0,2,0,3,1,3,1,3,1,3,2
+Stored Procedure.,3,3,1,3,1,3,1,3,1,3,1,5,0
+"Lulusan memiliki kemampuan untuk merancang dan mengelola serta mengevaluasi infrastruktur dan keamanan jaringan untuk mendukung layanan Teknologi Informasi (Profesi: Administrator Jaringan / Network Administrator, Analisis Keamanan Jaringan / Network Security Analyst, IT Support).",0,4,0,4,0,0,1,2,0,2,0,1,4
+Computer Arithmetic.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu memahami permasalahan-permasalahan yang diselesaikan dengan matematika diskrit.,2,2,1,2,1,3,0,3,0,2,1,3,2
+Mampu memahami aspek hukum forensik dijital.,2,2,1,2,1,4,0,3,0,3,0,2,3
+"Mampu merancang, membangun dan mengevaluasi sistem sebagai solusi pada suatu organisasi yang didistribusikan pada jaringan komputer dengan menerapkan prinsip-prinsip keamanan siber.",1,2,0,1,1,2,0,2,0,2,0,1,4
+"Mampu menerapkan pemikiran logis, kritis, sistematis pada hasil analisis informasi dan data untuk pengambilan keputusan secara tepat dalam konteks penyelesaian masalah di bidang teknologi informasi.",4,4,1,4,1,2,0,2,0,2,0,2,3
+"Profesional teknologi informasi yang mampu mengelola, mengimplementasikan dan mengevaluasi keamanan informasi dan teknologi berbasis cloud untuk memenuhi tujuan dan sasaran bisnis organisasi.",0,1,0,1,0,0,1,2,0,2,0,1,4
+Mahasiswa Mampu menyusun pseudocode dan diagram alir solusi pencarian dan pengurutan dengan penalaran yang benar.,3,2,0,2,0,3,1,3,1,3,1,3,2
+Mampu memahami beberapa alur produksi dan teknis animasi 3D meliputi (rigging dan animation) secara spesifik,4,4,1,4,1,4,1,3,0,3,0,3,2
+Mampu menerapkan rekayasa multimedia digital pada pengolahan aset-aset yang digunakan dalam permainan digital,3,3,1,3,1,3,1,3,1,3,1,5,0
+Menguasai struktur serta cara kerja platform web secara umum serta bagaimana interaksi antara platform web dengan lingkungan.,2,3,0,3,0,3,0,3,0,2,1,1,4
+Mahasiswa Mampu mengembangkan business case.,3,3,1,3,1,3,1,3,1,3,1,5,0
+Mahasiswa Mampu menetapkansecara tepat teknik data mining yang dapat digunakan oleh organisasi berdasarkan hasil analisis permasalahan dan ketersediaan data transaksi.,3,3,1,3,1,3,1,3,1,2,0,4,1
